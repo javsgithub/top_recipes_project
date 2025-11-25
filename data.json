@@ -1,0 +1,282 @@
+[
+    {
+        "recipe_name": "BOLO DE CENOURA",
+        "cover": "https://i.ytimg.com/vi/o_c_8iBfXz4/hqdefault.jpg",
+        "youtube_channel":"Ana Zambrin",
+        "recipe_url": "https://www.youtube.com/watch?v=o_c_8iBfXz4&t=3s",
+        "description": "Bolo de cenoura com cobertura de chocolate"
+    },
+    {
+        "recipe_name": "CHEESECAKE DE FRUTAS VERMELHAS",
+        "cover": "https://i.ytimg.com/vi/a8cBTbtlvR8/hqdefault.jpg",
+        "youtube_channel": "Letícia Sweet Cake",
+        "recipe_url": "https://www.youtube.com/watch?v=a8cBTbtlvR8",
+        "description": "Receita clássica de cheesecake de frutas vermelhas (New York Cheesecake)."
+    },
+    {
+        "recipe_name": "TORTA DE LIMÃO",
+        "cover": "https://i.ytimg.com/vi/wVVx4agepE0/hqdefault.jpg",
+        "youtube_channel": "Tata Pereira",
+        "recipe_url": "https://www.youtube.com/watch?v=wVVx4agepE0",
+        "description": "Você já comeu torta trufada de limão assim?? Super fácil"
+    },
+    {
+        "recipe_name": "BOLO DE CHOCOLATE",
+        "cover": "https://i.ytimg.com/vi/gdZLFE9t338/hqdefault.jpg",
+        "youtube_channel": "Panelaterapia",
+        "recipe_url": "https://www.youtube.com/watch?v=gdZLFE9t338",
+        "description": "O melhor bolo de chocolate do mundo, fofinho e molhadinho."
+    },
+    {
+        "recipe_name": "MOUSSE DE MARACUJÁ",
+        "cover": "https://i.ytimg.com/vi/d_Q6_ZTIBUE/hqdefault.jpg",
+        "youtube_channel": "Receitas de Pai",
+        "recipe_url": "https://www.youtube.com/watch?v=d_Q6_ZTIBUE",
+        "description": "Fácil demais!!! Mousse de maracujá perfeito - sobremesa refrescante"
+    },
+    {
+        "recipe_name": "PUDIM DE LEITE CONDENSADO",
+        "cover": "https://i.ytimg.com/vi/R0UEco1AgSQ/hqdefault.jpg?",
+        "youtube_channel": "Ana Zambrin",
+        "recipe_url": "https://www.youtube.com/watch?v=R0UEco1AgSQ",
+        "description": "A melhor receita de pudim de leite condensado que eu já fiz! Super fácil"
+    },
+    {
+        "recipe_name": "BOLO DE FUBÁ COM GOIABADA",
+        "cover": "https://i.ytimg.com/vi/S50AER98vO0/hqdefault.jpg",
+        "youtube_channel": "Menino Prendado",
+        "recipe_url": "https://www.youtube.com/watch?v=S50AER98vO0",
+        "description": "Bolo de fubá cremoso com pedaços de goiabada, perfeito para o café."
+    },
+    {
+        "recipe_name": "BRIGADEIRÃO",
+        "cover": "https://i.ytimg.com/vi/m2Tx-lObFa8/hqdefault.jpg",
+        "youtube_channel": "Isamara Amâncio",
+        "recipe_url": "https://www.youtube.com/watch?v=m2Tx-lObFa8",
+        "description": "Brigadeirão que não vai ao banho Maria e não precisa de gelatina."
+    },
+    {
+        "recipe_name": "BOLO DE BANANA CARAMELIZADA",
+        "cover": "https://i.ytimg.com/vi/JrvZo9uXDrk/hqdefault.jpg",
+        "youtube_channel": "Receitas da Cris",
+        "recipe_url": "https://www.youtube.com/watch?v=JrvZo9uXDrk",
+        "description": "Bolo de banana caramelizada fofinho e muito fácil de faPybL6_auQ8Mzer."
+    },
+    {
+        "recipe_name": "TORTA HOLANDESA",
+        "cover": "https://i.ytimg.com/vi/PybL6_auQ8M/hqdefault.jpg",
+        "youtube_channel": "Gabriel Freitas",
+        "recipe_url": "https://www.youtube.com/watch?v=PybL6_auQ8M",
+        "description": "Uma receita de torta holandesa de travessa muito fácil, rápida e deliciosa."
+    },
+    {
+        "recipe_name": "BOLO DE MILHO CREMOSO",
+        "cover": "https://i.ytimg.com/vi/NjOHyGlLrKI/hqdefault.jpg",
+        "youtube_channel": "Ana Zambrin",
+        "recipe_url": "https://www.youtube.com/watch?v=NjOHyGlLrKI",
+        "description": "Bolo de milho de latinha cremoso, parece uma pamonha de tão bom! SEM TRIGO"
+    },
+    {
+        "recipe_name": "MANJAR DE COCO",
+        "cover": "https://i.ytimg.com/vi/mxsgD-rhL4U/hqdefault.jpg",
+        "youtube_channel": "Receitas Da Cris",
+        "recipe_url": "https://www.youtube.com/watch?v=mxsgD-rhL4U",
+        "description": "Manjar de coco dos deuses com calda de ameixa."
+    },
+    {
+        "recipe_name": "BOLO RED VELVET",
+        "cover": "https://i.ytimg.com/vi/uLT2jwb3XQI/hqdefault.jpg",
+        "youtube_channel": "Receitas de Pai",
+        "recipe_url": "https://www.youtube.com/watch?v=uLT2jwb3XQI",
+        "description": "Bolo Red Velvet (veludo vermelho) com recheio de cream cheese."
+    },
+    {
+        "recipe_name": "QUINDIM",
+        "cover": "https://i.ytimg.com/vi/cmPKNKjRGk0/hqdefault.jpg",
+        "youtube_channel": "Cozinhando com a Ly",
+        "recipe_url": "https://www.youtube.com/watch?v=cmPKNKjRGk0",
+        "description": "Receita de quindim fácil e brilhante que derrete na boca."
+    },
+    {
+        "recipe_name": "PAVÊ DE CHOCOLATE",
+        "cover": "https://i.ytimg.com/vi/hWeaHhsi39g/hqdefault.jpg",
+        "youtube_channel": "Letícia Sweet Cake",
+        "recipe_url": "https://www.youtube.com/watch?v=hWeaHhsi39g",
+        "description": "Pavê de chocolate simples, fácil e delicioso para qualquer ocasião."
+    },
+    {
+        "recipe_name": "BOLO DE LARANJA",
+        "cover": "https://i.ytimg.com/vi/sgucdO0mj2c/hqdefault.jpg",
+        "youtube_channel": "Cozinhando com a Ly",
+        "recipe_url": "https://www.youtube.com/watch?v=sgucdO0mj2c",
+        "description": "Se é um bolo de laranja úmido e fofinho que você procura, achou!"
+    },
+    {
+        "recipe_name": "TIRAMISÙ",
+        "cover": "https://i.ytimg.com/vi/VxalHWcCGzg/hqdefault.jpg",
+        "youtube_channel": "Cook'n Enjoy",
+        "recipe_url": "https://www.youtube.com/watch?v=VxalHWcCGzg",
+        "description": "A receita original italiana de Tiramisù."
+    },
+    {
+        "recipe_name": "BOLO DE COCO GELADO",
+        "cover": "https://i.ytimg.com/vi/2FBS3_eUGRU/hqdefault.jpg",
+        "youtube_channel": "Letícia Sweet Cake",
+        "recipe_url": "https://www.youtube.com/watch?v=2FBS3_eUGRU",
+        "description": "Bolo de coco gelado e molhadinho, também conhecido como 'toalha felpuda'."
+    },
+    {
+        "recipe_name": "PETIT GÂTEAU",
+        "cover": "https://i.ytimg.com/vi/z-s0dNKnanM/hqdefault.jpg",
+        "youtube_channel": "Thigas Ribeiro",
+        "recipe_url": "https://www.youtube.com/watch?v=z-s0dNKnanM",
+        "description": "Aprenda a fazer um Petit Gâteau profissional com pouquíssimos ingredientes."
+    },
+    {
+        "recipe_name": "BOLO DE MAÇÃ COM CANELA",
+        "cover": "https://i.ytimg.com/vi/HgBlLaHyQ1c/hqdefault.jpg",
+        "youtube_channel": "Receitas que amo",
+        "recipe_url": "https://www.youtube.com/watch?v=HgBlLaHyQ1c",
+        "description": "Bolo de maçã com canela e iogurte, super fofinho e aromático."
+    },
+    {
+        "recipe_name": "MOUSSE DE CHOCOLATE",
+        "cover": "https://i.ytimg.com/vi/rG1osb8STH0/hqdefault.jpg",
+        "youtube_channel": "Receitas Nestlé",
+        "recipe_url": "https://www.youtube.com/watch?v=rG1osb8STH0",
+        "description": "Receita clássica e fácil de Mousse de Chocolate."
+    },
+    {
+        "recipe_name": "BOLO FORMIGUEIRO",
+        "cover": "https://i.ytimg.com/vi/i3YUaaSDD-w/hqdefault.jpg",
+        "youtube_channel": "Receitas Da Cris",
+        "recipe_url": "https://www.youtube.com/watch?v=i3YUaaSDD-w",
+        "description": "Bolo formigueiro fofinho com calda de chocolate"
+    },
+    {
+        "recipe_name": "PALHA ITALIANA",
+        "cover": "https://i.ytimg.com/vi/rO3xNYcnw84/hqdefault.jpg",
+        "youtube_channel": "Cozinha sem Misterio",
+        "recipe_url": "https://www.youtube.com/watch?v=rO3xNYcnw84",
+        "description": "Palha italiana tradicional, cremosa e fácil de fazer."
+    },
+    {
+        "recipe_name": "BOLO DE AIPIM (MANDIOCA)",
+        "cover": "https://i.ytimg.com/vi/fOYLzuGCgbg/hqdefault.jpg",
+        "youtube_channel": "Cozinhando com a Ly",
+        "recipe_url": "https://www.youtube.com/watch?v=fOYLzuGCgbg",
+        "description": "Bolo de aipim cremoso que derrete na boca - O melhor do mundo!"
+    },
+    {
+        "recipe_name": "TORTA DE FRANGO CREMOSA",
+        "cover": "https://i.ytimg.com/vi/s3ICS7FgnAw/hqdefault.jpg",
+        "youtube_channel": "Isamara Amâncio",
+        "recipe_url": "https://www.youtube.com/watch?v=s3ICS7FgnAw",
+        "description": "Torta de frango de liquidificador super cremosa e fácil."
+    },
+    {
+        "recipe_name": "BOLO DE PRESTÍGIO",
+        "cover": "https://i.ytimg.com/vi/TyHNuyNEIm4/hqdefault.jpg",
+        "youtube_channel": "Ana Zambrin",
+        "recipe_url": "https://www.youtube.com/watch?v=TyHNuyNEIm4",
+        "description": "Bolo prestígio com massa de chocolate e recheio cremoso de coco."
+    },
+    {
+        "recipe_name": "BROWNIE",
+        "cover": "https://i.ytimg.com/vi/fCdmM_R3h_4/hqdefault.jpg",
+        "youtube_channel": "Cooking station",
+        "recipe_url": "https://www.youtube.com/watch?v=fCdmM_R3h_4",
+        "description": "A melhor receita de brownie, com casquinha crocante e super úmido por dentro."
+    },
+    {
+        "recipe_name": "BOLO DE ABACAXI CARAMELIZADO",
+        "cover": "https://i.ytimg.com/vi/pD0lVEOPvQg/hqdefault.jpg",
+        "youtube_channel": "Havan Oficial",
+        "recipe_url": "https://www.youtube.com/watch?v=pD0lVEOPvQg",
+        "description": "Bolo de abacaxi invertido, caramelizado e super fofinho."
+    },
+    {
+        "recipe_name": "PÃO DE MEL",
+        "cover": "https://i.ytimg.com/vi/nsWFax70O94/hqdefault.jpg",
+        "youtube_channel": "Menino Prendado"    ,
+        "recipe_url": "https://www.youtube.com/watch?v=nsWFax70O94",
+        "description": "Pão de mel fofinho e recheado com doce de leite."
+    },
+    {
+        "recipe_name": "BOLO DE CHURROS",
+        "cover": "https://i.ytimg.com/vi/B3A7dE31i5k/hqdefault.jpg",
+        "youtube_channel": "Jana Cabral",
+        "recipe_url": "https://www.youtube.com/watch?v=B3A7dE31i5k",
+        "description": "Bolo de churros com doce de leite: uma combinação irresistível."
+    },
+    {
+        "recipe_name": "ARROZ DOCE CREMOSO",
+        "cover": "https://i.ytimg.com/vi/K3kkrDSy8SY/hqdefault.jpg",
+        "youtube_channel": "Van Oliveira",
+        "recipe_url": "https://www.youtube.com/watch?v=K3kkrDSy8SY",
+        "description": "Arroz doce super cremoso, perfeito e saboroso."
+    },
+    {
+        "recipe_name": "BOLO DE NOZES",
+        "cover": "https://i.ytimg.com/vi/R1Le4iojNak/hqdefault.jpg",
+        "youtube_channel": "Cook'n Enjoy",
+        "recipe_url": "https://www.youtube.com/watch?v=R1Le4iojNak",
+        "description": "Bolo de nozes com leite condensado, perfeito para festas."
+    },
+    {
+        "recipe_name": "BANOFFEE PIE",
+        "cover": "https://i.ytimg.com/vi/iTcb7EcTxfg/hqdefault.jpg",
+        "youtube_channel": "Hanath Bava",
+        "recipe_url": "https://www.youtube.com/watch?v=iTcb7EcTxfg",
+        "description": "Torta Banoffee fácil com banana, leite condensado e chantilly."
+    },
+    {
+        "recipe_name": "BOLO DE LIMÃO COM COBERTURA",
+        "cover": "https://i.ytimg.com/vi/J6f8vgBNqXQ/hqdefault.jpg",
+        "youtube_channel": "Gordices da Teka",
+        "recipe_url": "https://www.youtube.com/watch?v=J6f8vgBNqXQ",
+        "description": "Bolo de limão fofinho com uma cobertura super cremosa e azedinha."
+    },
+    {
+        "recipe_name": "BOLO CROCANTE",
+        "cover": "https://i.ytimg.com/vi/EIiT0HUW77U/hqdefault.jpg",
+        "youtube_channel": "Bruhno Rafael",
+        "recipe_url": "https://www.youtube.com/watch?v=EIiT0HUW77U",
+        "description": "Bolo crocante de ninho com brigadeiro de nutella e casquinha crocante de sucrilho."
+    },
+    {
+        "recipe_name": "BOLO DE ROLO",
+        "cover": "https://i.ytimg.com/vi/cjxtjUY4tK4/hqdefault.jpg",
+        "youtube_channel": "Receitas de Pai",
+        "recipe_url": "https://www.youtube.com/watch?v=cjxtjUY4tK4",
+        "description": "Bolo de rolo pernambucano com recheio de goiabada."
+    },
+    {
+        "recipe_name": "PANNA COTTA",
+        "cover": "https://i.ytimg.com/vi/ncCrU3_8lXk/hq720.jpg",
+        "youtube_channel": "Cook'n Enjoy",
+        "recipe_url": "https://www.youtube.com/watch?v=ncCrU3_8lXkE",
+        "description": "Panna Cotta italiana com calda de frutas vermelhas."
+    },
+    {
+        "recipe_name": "BOLO MÁRMORE",
+        "cover": "https://i.ytimg.com/vi/yJxDDIPIwPA/hqdefault.jpg",
+        "youtube_channel": "Mil Delicias na Cozinha",
+        "recipe_url": "https://www.youtube.com/watch?v=yJxDDIPIwPA",
+        "description": "Bolo mármore tradicional fofinho, fácil e simples, também chamado de mesclado ou frape."
+    },
+    {
+        "recipe_name": "TORTA DE MAÇÃ AMERICANA",
+        "cover": "https://i.ytimg.com/vi/mZrQwLtylAk/hqdefault.jpg",
+        "youtube_channel": "Dika da Naka",
+        "recipe_url": "https://www.youtube.com/watch?v=mZrQwLtylAk",
+        "description": "A melhor torta clássica de maçã americana (American Pie)."
+    },
+    {
+        "recipe_name": "SONHO DE PADARIA",
+        "cover": "https://i.ytimg.com/vi/2GfuP-UIXig/hqdefault.jpg",
+        "youtube_channel": "Isamara Amâncio",
+        "recipe_url": "hhttps://www.youtube.com/watch?v=2GfuP-UIXig",
+        "description": "Sonho de padaria tradicional, mega fofinho e recheio cremoso - um sonho de receita!"
+    }
+]
